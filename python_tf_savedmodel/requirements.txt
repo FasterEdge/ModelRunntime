@@ -1,6 +1,6 @@
 numpy>=2.5.5
 opencv-python>=5.0.0.93
 tensorflow>=2.21.0
-certifi>=2026.10.23
+certifi>=2026.11.20
 idna>=3.20
 setuptools>=84.2.1

@@ -1,6 +1,6 @@
 {
   "name": "node_onnxruntime",
-  "version": "1.0.20261123",
+  "version": "1.0.20261224",
   "main": "index.js",
   "dependencies": {
     "onnxruntime-node": "^1.31.1"

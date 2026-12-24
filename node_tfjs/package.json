@@ -1,13 +1,19 @@
 {
   "name": "node_tfjs",
-  "version": "1.0.20261123",
+  "version": "1.0.20261224",
   "main": "index.js",
+  "scripts": {
+    "postinstall": "node scripts/stage-tfjs.cjs"
+  },
   "dependencies": {
     "@tensorflow/tfjs-node": "^4.22.0"
   },
   "overrides": {
     "@mapbox/node-pre-gyp": "2.0.3",
     "adm-zip": "0.6.1",
-    "tar": "7.5.23"
+    "tar": "8.2.0"
+  },
+  "allowScripts": {
+    "@tensorflow/tfjs-node@4.22.0": true
   }
 }

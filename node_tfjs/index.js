@@ -2,6 +2,14 @@
 // TensorFlow.js Node.js 推理示例
 // 动态参数均用注释占位，按实际模型修改
 
+const util = require("util");
+
+// @tensorflow/tfjs-node 4.22.0 still calls the Node 24 removed
+// util.isNullOrUndefined helper.
+if (typeof util.isNullOrUndefined !== "function") {
+  util.isNullOrUndefined = (value) => value === null || value === undefined;
+}
+
 const tf = require("@tensorflow/tfjs-node");
 
 async function main() {

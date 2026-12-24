@@ -1,5 +1,5 @@
 module github.com/FasterEdge/ModelRunntime/go_onnxruntime
 
-go 1.27.4
+go 1.27.5
 
 require github.com/yalue/onnxruntime_go v1.38.0

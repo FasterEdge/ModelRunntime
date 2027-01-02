@@ -9,7 +9,7 @@ opencv-python>=5.1.0.95
 numpy>= 2.5.5
 yolov5>= 7.0.14
 setuptools<85
-certifi>=2026.10.18
+certifi>= 2026.11.20
 idna>=3.22
 protobuf>=5.29.6
 scipy>=1.10.0

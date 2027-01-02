@@ -1,6 +1,6 @@
 {
   "name": "node_tfjs",
-  "version": "1.0.20261224",
+  "version": "1.0.20270102",
   "main": "index.js",
   "scripts": {
     "postinstall": "node scripts/stage-tfjs.cjs"
